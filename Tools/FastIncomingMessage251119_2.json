@@ -1,0 +1,250 @@
+[{
+  "_id": {
+    "$oid": "691d7c20ae2637b7e160b949"
+  },
+  "Channel": "4",
+  "PacketNum": 490,
+  "SendingDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.140Z"
+  },
+  "TemplateId": 14,
+  "MsgType": "d",
+  "MsgName": "SecurityDefinition",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"ApplID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"SecurityReqID\":{\"Value\":\"638991583938930272\"},\"SecurityResponseType\":{\"Value\":\"4\"},\"LastRptRequested\":null,\"Symbol\":{\"Value\":\"GOLDMINI-NOV2025JAN2026-SPD\"},\"SecurityStatus\":{\"Value\":\"@\"},\"CFICode\":{\"Value\":\"\\u0002\"},\"SecurityType\":{\"Value\":\"FUT\"},\"PriceType\":{\"Value\":\"8658\"},\"SettlType\":null,\"PartitionID\":null,\"SecurityAltIDs\":{\"Items\":[{\"$id\":\"2\",\"SecurityAltID\":{\"Value\":\"\"},\"SecurityAltIDSource\":{\"Value\":\"\"}}]},\"MarketSegments\":null,\"SecurityDesc\":null,\"Name\":\"SecurityDefinition\",\"TemplateId\":14,\"MsgType\":{\"Value\":\"d\"},\"SendingTime\":{\"Value\":\"20251119-08:12:48.218262\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "IMA2soVHT0xETUlOSS1OT1YyMDI1SkFOMjAyNi1TUMSCwEJEMTEwMTIwMjZHT0xEMUvHgIPQR09MRE1JTi0yNk5PVjIwMjUtWNiD0EdPTERNSU4tMjhKQU4yMDI2LVjYgoKAgoCAMjAyNTExMrY=",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.140Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "691d7c20ae2637b7e160b946"
+  },
+  "Channel": "4",
+  "PacketNum": 489,
+  "SendingDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.131Z"
+  },
+  "TemplateId": 14,
+  "MsgType": "d",
+  "MsgName": "SecurityDefinition",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"ApplID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"SecurityReqID\":{\"Value\":\"638991583938930272\"},\"SecurityResponseType\":{\"Value\":\"4\"},\"LastRptRequested\":null,\"Symbol\":{\"Value\":\"RICE1MT-28JAN2026-XX\"},\"SecurityStatus\":{\"Value\":\"@\"},\"CFICode\":{\"Value\":\"\\u0002\"},\"SecurityType\":{\"Value\":\"FUT\"},\"PriceType\":{\"Value\":\"8658\"},\"SettlType\":null,\"PartitionID\":null,\"SecurityAltIDs\":{\"Items\":[{\"$id\":\"2\",\"SecurityAltID\":{\"Value\":\"\"},\"SecurityAltIDSource\":{\"Value\":\"\"}}]},\"MarketSegments\":{\"Items\":[{\"$id\":\"3\",\"MarketSegmentID\":{\"Value\":\"RICE1MT\"}}]},\"SecurityDesc\":null,\"Name\":\"SecurityDefinition\",\"TemplateId\":14,\"MsgType\":{\"Value\":\"d\"},\"SendingTime\":{\"Value\":\"20251119-08:12:48.218236\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "IMC2hVJJQ0UxTVQtMjhKQU4yMDI2LVjYgsBCRDAxMjZSSUNFWDGxgsBSSUNFMU3UgIKAgqAxMDAwMLCDwICAMjAyNjAxMrg=",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.131Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "691d7c20ae2637b7e160b943"
+  },
+  "Channel": "4",
+  "PacketNum": 488,
+  "SendingDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.122Z"
+  },
+  "TemplateId": 14,
+  "MsgType": "d",
+  "MsgName": "SecurityDefinition",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"ApplID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"SecurityReqID\":{\"Value\":\"638991583938930272\"},\"SecurityResponseType\":{\"Value\":\"4\"},\"LastRptRequested\":null,\"Symbol\":{\"Value\":\"GOLD1KG-NOV2025JAN2026-SPD\"},\"SecurityStatus\":{\"Value\":\"@\"},\"CFICode\":{\"Value\":\"\\u0002\"},\"SecurityType\":{\"Value\":\"FUT\"},\"PriceType\":{\"Value\":\"8658\"},\"SettlType\":null,\"PartitionID\":null,\"SecurityAltIDs\":{\"Items\":[{\"$id\":\"2\",\"SecurityAltID\":{\"Value\":\"\"},\"SecurityAltIDSource\":{\"Value\":\"\"}}]},\"MarketSegments\":null,\"SecurityDesc\":null,\"Name\":\"SecurityDefinition\",\"TemplateId\":14,\"MsgType\":{\"Value\":\"d\"},\"SendingTime\":{\"Value\":\"20251119-08:12:48.218166\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "IMC2hUdPTEQxS0ctTk9WMjAyNUpBTjIwMjYtU1DEgsBCRDExMjUwMTI2R09MRDFLx4CD0EdPTEQxS0ctMjZOT1YyMDI1LVjYg9BHT0xEMUtHLTI4SkFOMjAyNi1Y2IKCgIKAgDIwMjUxMTK2",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.123Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "691d7c20ae2637b7e160b940"
+  },
+  "Channel": "4",
+  "PacketNum": 487,
+  "SendingDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.114Z"
+  },
+  "TemplateId": 14,
+  "MsgType": "d",
+  "MsgName": "SecurityDefinition",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"ApplID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"SecurityReqID\":{\"Value\":\"638991583938930272\"},\"SecurityResponseType\":{\"Value\":\"4\"},\"LastRptRequested\":null,\"Symbol\":{\"Value\":\"GOLD1KG-NOV2025DEC2025-SPD\"},\"SecurityStatus\":{\"Value\":\"@\"},\"CFICode\":{\"Value\":\"\\u0002\"},\"SecurityType\":{\"Value\":\"FUT\"},\"PriceType\":{\"Value\":\"8658\"},\"SettlType\":null,\"PartitionID\":null,\"SecurityAltIDs\":{\"Items\":[{\"$id\":\"2\",\"SecurityAltID\":{\"Value\":\"\"},\"SecurityAltIDSource\":{\"Value\":\"\"}}]},\"MarketSegments\":null,\"SecurityDesc\":null,\"Name\":\"SecurityDefinition\",\"TemplateId\":14,\"MsgType\":{\"Value\":\"d\"},\"SendingTime\":{\"Value\":\"20251119-08:12:48.218160\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "IMA2sIVHT0xEMUtHLU5PVjIwMjVERUMyMDI1LVNQxILAQkQxMTEyMjAyNUdPTEQxS8eAg9BHT0xEMUtHLTI2Tk9WMjAyNS1Y2IPQR09MRDFLRy0zMERFQzIwMjUtWNiCgsBDRNOCoDMwMDAwsIAyMDI1MTEytg==",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.114Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "691d7c20ae2637b7e160b93d"
+  },
+  "Channel": "4",
+  "PacketNum": 486,
+  "SendingDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.108Z"
+  },
+  "TemplateId": 14,
+  "MsgType": "d",
+  "MsgName": "SecurityDefinition",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"ApplID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"SecurityReqID\":{\"Value\":\"638991583938930272\"},\"SecurityResponseType\":{\"Value\":\"4\"},\"LastRptRequested\":null,\"Symbol\":{\"Value\":\"AFTABAUTO-NOV2025JAN2026-SPD\"},\"SecurityStatus\":{\"Value\":\"@\"},\"CFICode\":{\"Value\":\"\\u0002\"},\"SecurityType\":{\"Value\":\"FUT\"},\"PriceType\":{\"Value\":\"8658\"},\"SettlType\":null,\"PartitionID\":null,\"SecurityAltIDs\":{\"Items\":[{\"$id\":\"2\",\"SecurityAltID\":{\"Value\":\"\"},\"SecurityAltIDSource\":{\"Value\":\"\"}}]},\"MarketSegments\":null,\"SecurityDesc\":null,\"Name\":\"SecurityDefinition\",\"TemplateId\":14,\"MsgType\":{\"Value\":\"d\"},\"SendingTime\":{\"Value\":\"20251119-08:12:48.218152\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "IMA1soVBRlRBQkFVVE8tTk9WMjAyNUpBTjIwMjYtU1DEgsBCRDExMDEyNTI2QUZUQUKxgIPQQUZUQUJBVVRPMjZOT1YyMDI1LVjYg9BBRlRBQkFVVE8tMjhKQU4yMDI2LVjYgoKAgoCAMjAyNTExMrY=",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.108Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "691d7c20ae2637b7e160b93a"
+  },
+  "Channel": "4",
+  "PacketNum": 485,
+  "SendingDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.099Z"
+  },
+  "TemplateId": 14,
+  "MsgType": "d",
+  "MsgName": "SecurityDefinition",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"ApplID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"SecurityReqID\":{\"Value\":\"638991583938930272\"},\"SecurityResponseType\":{\"Value\":\"4\"},\"LastRptRequested\":null,\"Symbol\":{\"Value\":\"CTNLS-30DEC2025-2800-PE\"},\"SecurityStatus\":{\"Value\":\"@\"},\"CFICode\":{\"Value\":\"@\"},\"SecurityType\":{\"Value\":\"\\u0002\"},\"PriceType\":{\"Value\":\"8658\"},\"SettlType\":null,\"PartitionID\":null,\"SecurityAltIDs\":null,\"MarketSegments\":{\"Items\":[{\"$id\":\"2\",\"MarketSegmentID\":{\"Value\":\"BANGAS\"}}]},\"SecurityDesc\":null,\"Name\":\"SecurityDefinition\",\"TemplateId\":14,\"MsgType\":{\"Value\":\"d\"},\"SendingTime\":{\"Value\":\"20251119-08:12:48.167557\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "IEDAt4VDVE5MUy0zMERFQzIwMjUtMjgwMC1QxYKAgoCDnICCgIKAg8CAgDIwMjUxMjOw",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.099Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "691d7c20ae2637b7e160b937"
+  },
+  "Channel": "4",
+  "PacketNum": 484,
+  "SendingDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.091Z"
+  },
+  "TemplateId": 14,
+  "MsgType": "d",
+  "MsgName": "SecurityDefinition",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"ApplID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"SecurityReqID\":{\"Value\":\"638991583938930272\"},\"SecurityResponseType\":{\"Value\":\"4\"},\"LastRptRequested\":null,\"Symbol\":{\"Value\":\"CTNLS-30DEC2025-2700-PE\"},\"SecurityStatus\":{\"Value\":\"@\"},\"CFICode\":{\"Value\":\"@\"},\"SecurityType\":{\"Value\":\"\\u0002\"},\"PriceType\":{\"Value\":\"8658\"},\"SettlType\":null,\"PartitionID\":null,\"SecurityAltIDs\":null,\"MarketSegments\":{\"Items\":[{\"$id\":\"2\",\"MarketSegmentID\":{\"Value\":\"BANGAS\"}}]},\"SecurityDesc\":null,\"Name\":\"SecurityDefinition\",\"TemplateId\":14,\"MsgType\":{\"Value\":\"d\"},\"SendingTime\":{\"Value\":\"20251119-08:12:48.167550\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "IEDANbCFQ1ROTFMtMzBERUMyMDI1LTI3MDAtUMWCgIKAg5uAgoCCgIPAgIAyMDI1MTIzsA==",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.091Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "691d7c20ae2637b7e160b934"
+  },
+  "Channel": "4",
+  "PacketNum": 483,
+  "SendingDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.083Z"
+  },
+  "TemplateId": 14,
+  "MsgType": "d",
+  "MsgName": "SecurityDefinition",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"ApplID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"SecurityReqID\":{\"Value\":\"638991583938930272\"},\"SecurityResponseType\":{\"Value\":\"4\"},\"LastRptRequested\":null,\"Symbol\":{\"Value\":\"CTNLS-30DEC2025-3300-PE\"},\"SecurityStatus\":{\"Value\":\"@\"},\"CFICode\":{\"Value\":\"@\"},\"SecurityType\":{\"Value\":\"\\u0002\"},\"PriceType\":{\"Value\":\"8658\"},\"SettlType\":null,\"PartitionID\":null,\"SecurityAltIDs\":null,\"MarketSegments\":{\"Items\":[{\"$id\":\"2\",\"MarketSegmentID\":{\"Value\":\"BANGAS\"}}]},\"SecurityDesc\":null,\"Name\":\"SecurityDefinition\",\"TemplateId\":14,\"MsgType\":{\"Value\":\"d\"},\"SendingTime\":{\"Value\":\"20251119-08:12:48.167543\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "IEDANLOFQ1ROTFMtMzBERUMyMDI1LTMzMDAtUMWCgIKAg6GAgoCCgIPAgIAyMDI1MTIzsA==",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.083Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "691d7c20ae2637b7e160b931"
+  },
+  "Channel": "4",
+  "PacketNum": 482,
+  "SendingDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.072Z"
+  },
+  "TemplateId": 14,
+  "MsgType": "d",
+  "MsgName": "SecurityDefinition",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"ApplID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"SecurityReqID\":{\"Value\":\"638991583938930272\"},\"SecurityResponseType\":{\"Value\":\"4\"},\"LastRptRequested\":null,\"Symbol\":{\"Value\":\"CTNLS-30DEC2025-3100-PE\"},\"SecurityStatus\":{\"Value\":\"@\"},\"CFICode\":{\"Value\":\"@\"},\"SecurityType\":{\"Value\":\"\\u0002\"},\"PriceType\":{\"Value\":\"8658\"},\"SettlType\":null,\"PartitionID\":null,\"SecurityAltIDs\":null,\"MarketSegments\":{\"Items\":[{\"$id\":\"2\",\"MarketSegmentID\":{\"Value\":\"BANGAS\"}}]},\"SecurityDesc\":null,\"Name\":\"SecurityDefinition\",\"TemplateId\":14,\"MsgType\":{\"Value\":\"d\"},\"SendingTime\":{\"Value\":\"20251119-08:12:48.167535\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "IEDAM7WFQ1ROTFMtMzBERUMyMDI1LTMxMDAtUMWCgIKAg5+AgoCCgIPAgIAyMDI1MTIzsA==",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.072Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "691d7c20ae2637b7e160b92e"
+  },
+  "Channel": "4",
+  "PacketNum": 481,
+  "SendingDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.062Z"
+  },
+  "TemplateId": 14,
+  "MsgType": "d",
+  "MsgName": "SecurityDefinition",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"ApplID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"SecurityReqID\":{\"Value\":\"638991583938930272\"},\"SecurityResponseType\":{\"Value\":\"4\"},\"LastRptRequested\":null,\"Symbol\":{\"Value\":\"CTNLS-30DEC2025-3000-PE\"},\"SecurityStatus\":{\"Value\":\"@\"},\"CFICode\":null,\"SecurityType\":{\"Value\":\"OP\"},\"PriceType\":{\"Value\":\"8658\"},\"SettlType\":null,\"PartitionID\":null,\"SecurityAltIDs\":{\"Items\":[{\"$id\":\"2\",\"SecurityAltID\":{\"Value\":\"\"},\"SecurityAltIDSource\":{\"Value\":\"\"}}]},\"MarketSegments\":{\"Items\":[]},\"SecurityDesc\":null,\"Name\":\"SecurityDefinition\",\"TemplateId\":14,\"MsgType\":{\"Value\":\"d\"},\"SendingTime\":{\"Value\":\"20251119-08:12:48.167522\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "IFHAMrKFQ1ROTFMtMzBERUMyMDI1LTMwMDAtUMWCgE/QgoCBhIOAgoCCoDUwMLCDwICAMjAyNTEyM7A=",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2025-11-19T08:13:20.062Z"
+  }
+}]
