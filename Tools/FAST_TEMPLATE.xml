@@ -1,14 +1,60 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Millennium Exchange 7.10 - FAST Templates
+	Version: 7.10.14-01
+	Release Date: 09-Sep-2011
+    _____________________________________________
 
-<templates xmlns="http://www.fixprotocol.org/ns/fast/td/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
-
-	<!-- New FAST template derived from FAST_TEMPLATE.xml with defensive absorbers converted
-     to non-stateful tails where appropriate and large per-entry/sequence copy lists collapsed
-     to single tail absorbers to avoid presence-map and copy-state misalignment. -->
-
-	<!-- BEGIN: authoritative FAST_TEMPLATE_2025.xml content -->
-
-	<!-- Standard Headers and Trailers -->
+	Millennium Exchange publishes the following types of FAST messages:
+	1.0 Server Initiated:
+		1.1 Admin Messages:
+			1.1.1 Logon
+			1.1.2 Logout
+			
+		1.2 Application Messages:
+			1.2.1 Security Definition
+			1.2.2 Security Status
+			1.2.3 Market Data Snapshot( Full Refresh)
+			1.2.4 Market  Data Incremental Refresh
+			1.2.5 Quote Message
+			1.2.6 News
+			1.2.7 Market Data Request Reject
+			1.2.8 Business Message Request 
+			1.2.9 Application Message Reqeust Ack
+			1.2.10 Application Message Report
+		
+	2.0 Client Initiated:
+		2.1 Admin Messages:
+			2.1.1 Heatbeat
+		
+		2.2 Application Messages:
+			2.2.1 Security Definition Request 
+			2.2.2 Market Data Request
+			2.2.3 Application Message Request
+				
+	
+	Message Templates
+	_________________
+	
+	FAST templates for the messages specified below are constructed in the following manner:
+	1. Each message is broken down in to three parts:
+		- Message Header
+		- Message Body
+		- Message Trailer
+		
+		A separate header is defined for each message as a separate template reference. Each of the headers will refer to a common template
+		reference, StandardHeaderServerInitiated or StandardHeaderClientInitiated.
+		
+		Each message refers to a common trailer, StandardTrailer.
+	2. Elements inside each Sequence block is defined as a separate template for re-use (e.g. Party block, Appl block). However this standard may not always be relevant (although still followed) for some of the Sequences (e.g. RelatedSymbols block) where there is only a single element is present inside the Sequence.
+	
+	Data Types
+	__________
+	Data Types referred to in the messages are defined as per FAST standard:
+		http://www.fixprotocol.org/documents/3066/FAST%20Specification%201%20x%201.pdf
+	String data type supported in Millennium Exchange refers to 7-bit String support (i.e. ASCII 0-127 range).
+-->
+<templates xmlns="http://www.fixprotocol.org/ns/fast/td/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fixprotocol.org/ns/fast/td/1.1 T:\dev05\MDS\MDST\source\mdst\config\FAST\FASTTemplate.xsd">
 
 	<template name="StandardHeaderClientInitiated">
 		<string name="SendingTime" id="52" presence="mandatory"></string>
@@ -24,35 +70,39 @@
 		<typeRef name="StandardTrailer"/>
 	</template>
 
-	<!-- Admin Messages -->
+	<!--     
+    ___________________________________________________________________________
 
-	<!-- Logon -->
+    Session messages
+    ___________________________________________________________________________
+-->
+
 	<template name="LogonHeader">
 		<typeRef name="StandardHeader"/>
-		<string name="MsgType" id="35" presence="mandatory"></string>
+		<string name="MessageType" id="35"></string>
 		<templateRef name="StandardHeaderClientInitiated"/>
 	</template>
 
-	<template name="Logon" id="1" dictionary="Logon">
+	<template name="Logon" id="1">
 		<typeRef name="Logon"/>
 		<templateRef name="LogonHeader"/>
-		<string name="ApplID" id="1180" presence="optional"></string>
+		<string name="AppID" id="1180" presence="optional"></string>
 		<uInt32 name="HeartBtInt" id="108" presence="mandatory"></uInt32>
-		<string name="UserName" id="553" presence="optional"></string>
+		<!-- This should not be optional-->
+		<string name="Username" id="553" presence="optional"></string>
 		<string name="Password" id="554" presence="optional"></string>
 		<string name="NewPassword" id="925" presence="optional"></string>
 		<uInt32 name="SessionStatus" id="1409" presence="optional"></uInt32>
 		<templateRef name="StandardTrailer"/>
 	</template>
 
-	<!-- Logout -->
 	<template name="LogoutHeader">
 		<typeRef name="StandardHeader"/>
-		<string name="MsgType" id="35" presence="mandatory"></string>
-		<templateRef name="StandardHeaderClientInitiated"/>
+		<string name="MessageType" id="35"></string>
+		<string name="SendingTime" id="52" presence="mandatory"></string>
 	</template>
 
-	<template name="Logout" id="2" dictionary="Logout">
+	<template name="Logout" id="2">
 		<typeRef name="Logout"/>
 		<templateRef name="LogoutHeader"/>
 		<string name="ApplID" id="1180" presence="optional"></string>
@@ -61,12 +111,10 @@
 		<templateRef name="StandardTrailer"/>
 	</template>
 
-	<!-- Heartbeat -->
 	<template name="HeartbeatHeader">
 		<typeRef name="StandardHeader"/>
-		<string name="MsgType" id="35" presence="mandatory"></string>
+		<string name="MessageType" id="35"></string>
 		<templateRef name="StandardHeaderClientInitiated"/>
-		<!--<templateRef name="StandardHeaderServerInitiated"/>-->
 	</template>
 
 	<template name="Heartbeat" id="3">
@@ -76,116 +124,17 @@
 		<uInt32 name="AppNewSeqNum" id="1399" presence="mandatory"></uInt32>
 		<templateRef name="StandardTrailer"/>
 	</template>
+	<!--     
+    ___________________________________________________________________________
 
-	<!-- Application Messages - Client Initiated -->
+    Client Initiated Business messages
+    ___________________________________________________________________________
+-->
 
-	<!-- Security Definition Request -->
-	<!-- Begin of fixing market data -->
-	<!-- FIXED SECURITY DEFINITION GROUPS -->
-	<template name="SecurityStatusHeader">
-		<typeRef name="StandardHeader"/>
-		<string name="MsgType" id="35" presence="mandatory">
-			<constant value="f"/>
-		</string>
-		<string name="PossDupFlag" id="43" presence="optional">
-			<default value="N"/>
-		</string>
-		<string name="ExchangeID" id="207" presence="optional"></string>
-		<uInt32 name="PartitionID" id="1000" presence="optional"></uInt32>
-		<templateRef name="StandardHeaderServerInitiated"/>
-	</template>
-
-	<!-- SecurityAltIDs group -->
-	<template name="DefSecurityAltID" id="10" dictionary="DefSecurityAltID">
-		<typeRef name="DefSecurityAltID"/>
-		<!-- per-entry prefix absorber for unexpected vendor bytes -->
-		<string name="SecurityAltIDPrefixRaw" presence="optional">
-			<tail/>
-		</string>
-
-		<string name="SecurityAltID" id="455" presence="optional">
-			<copy/>
-		</string>
-		<string name="SecurityAltIDSource" id="456" presence="optional">
-			<copy/>
-		</string>
-
-		<!-- single raw absorber per-entry to tolerate vendor extensions without using copy-state -->
-		<string name="SecurityAltExtRaw" presence="optional">
-			<tail/>
-		</string>
-	</template>
-
-	<!-- PBValues and PriceBand subgroups -->
-	<template name="NoPriceBandValues" id="32" dictionary="NoPriceBandValues">
-		<typeRef name="NoPriceBandValues"/>
-		<decimal name="HighPBLimitPrice" id="1149" presence="optional">
-			<copy/>
-		</decimal>
-		<decimal name="LowPBLimitPrice"  id="1148" presence="optional">
-			<copy/>
-		</decimal>
-		<uInt32  name="PBPriceLimitType" id="1306" presence="optional">
-			<copy/>
-		</uInt32>
-		<uInt32  name="PBBandType"       id="32033" presence="optional">
-			<copy/>
-		</uInt32>
-		<uInt32  name="PBBandAction"     id="32034" presence="optional">
-			<copy/>
-		</uInt32>
-
-		<string name="PBExtraRaw" presence="optional">
-			<copy/>
-		</string>
-	</template>
-
-	<template name="NoPriceBandLimits" id="33" dictionary="NoPriceBandLimits">
-		<typeRef name="NoPriceBandLimits"/>
-		<uInt32 name="PBPriceLimitUpdate" id="32028" presence="optional">
-			<copy/>
-		</uInt32>
-		<sequence name="PBValues" presence="optional">
-			<length name="PBNoPriceBandValues" id="32032"/>
-			<templateRef name="NoPriceBandValues"/>
-			<string name="PBValuesExt" presence="optional">
-				<copy/>
-			</string>
-		</sequence>
-	</template>
-
-	<!-- MarketSegment group -->
-	<template name="MarketSegment" id="13" dictionary="MarketSegment">
-		<typeRef name="MarketSegment"/>
-		<string name="MarketSegmentID" id="1300" presence="optional">
-			<copy/>
-		</string>
-
-		<sequence name="PBValues" presence="optional">
-			<length name="PBNoPriceBandValues" id="32032"/>
-			<templateRef name="NoPriceBandValues"/>
-		</sequence>
-
-		<!-- raw absorber for trailing vendor fields -->
-		<string name="MarketSegmentRaw" presence="optional">
-			<copy/>
-		</string>
-	</template>
-
-	<sequence name="MarketSegments" presence="optional">
-		<length name="NoMarketSegments" id="1310"/>
-		<templateRef name="MarketSegment"/>
-		<!-- vendor padding or extension bytes between segments -->
-		<string name="MarketSegmentExtra" presence="optional">
-			<copy/>
-		</string>
-	</sequence>
-
-	<!-- End of template correction for security definition -->
-
+	<!-- SecurityDefinitionRequest -->
 	<template name="SecurityDefinitionRequestHeader">
 		<typeRef name="MarketDataRequestHeader"/>
-		<string name="MsgType" id="35" presence="mandatory"></string>
+		<string name="MessageType" id="35" presence="mandatory"></string>
 		<templateRef name="StandardHeaderClientInitiated"/>
 	</template>
 
@@ -199,10 +148,10 @@
 		<templateRef name="StandardTrailer"/>
 	</template>
 
-	<!-- Market Data Request -->
+	<!-- MarketDataRequest -->
 	<template name="MarketDataRequestHeader">
 		<typeRef name="MarketDataRequestHeader"/>
-		<string name="MsgType" id="35" presence="mandatory"></string>
+		<string name="MessageType" id="35" presence="mandatory"></string>
 		<templateRef name="StandardHeaderClientInitiated"/>
 	</template>
 
@@ -226,31 +175,163 @@
 		<string name="MDReqID" id="262" presence="mandatory"></string>
 		<uInt32 name="SubscriptionRequestType" id="263" presence="mandatory"></uInt32>
 		<sequence name="NoMDEntryTypes" presence="optional">
-			<length name="NoMDEntryTypes" id="267"/>
+			<length name="MDEntryType" id="267"/>
 			<templateRef name="MDEntryType"/>
 		</sequence>
-		<sequence name="NoRelatedSym" presence="optional">
-			<length name="NoRelatedSym" id="146"/>
+		<sequence name="RelatedSymbol" presence="optional">
+			<length name="RelatedSymbol" id="146"/>
 			<templateRef name="RelatedSymbol" />
 		</sequence>
 		<templateRef name="StandardTrailer"/>
 	</template>
 
-	<!-- Application Messages - Server Initiated -->
+	<!-- ApplicationMessageRequest -->
+	<template name="ApplicationMessageRequestHeader">
+		<typeRef name="ApplicationMessageRequestHeader"/>
+		<string name="MessageType" id="35" presence="mandatory"></string>
+		<templateRef name="StandardHeaderClientInitiated"/>
+	</template>
 
-	<!-- Security Definition -->
+	<template name="NoApplID" id="8" dictionary="NoApplID">
+		<typeRef name="NoApplID"/>
+		<string name="RefApplID" id="1355" presence="optional"></string>
+		<uInt32 name="ApplBegSeqNum" id="1182" presence="optional"></uInt32>
+		<uInt32 name="ApplEndSeqNum" id="1183" presence="optional"></uInt32>
+	</template>
+
+	<template name="ApplicationMessageRequest" id="9" dictionary="ApplicationMessageRequest">
+		<typeRef name="ApplicationMessageRequest"/>
+		<templateRef name="ApplicationMessageRequestHeader"/>
+		<string name="ApplReqID" id="1346" presence="mandatory"></string>
+		<uInt32 name="ApplReqType" id="1347" presence="mandatory"></uInt32>
+		<sequence name="NoApplIDs" presence="optional">
+			<length name="NoApplIDs" id="1351"/>
+			<templateRef name="NoApplID"/>
+		</sequence>
+		<templateRef name="StandardTrailer"/>
+	</template>
+
+	<!--     
+    ___________________________________________________________________________
+
+    Server Initiated Business messages
+    ___________________________________________________________________________
+-->
+
+	<!-- SecurityDefinition -->
 	<template name="SecurityDefinitionHeader">
 		<typeRef name="StandardHeader"/>
-		<string name="MsgType" id="35" presence="mandatory">
+		<string name="MessageType" id="35" presence="mandatory">
 			<constant value="d"/>
 		</string>
 		<templateRef name="StandardHeaderServerInitiated"/>
 	</template>
 
-	<!-- SecurityDefinition main template reference -->
-	<template name="SecurityDefinition" id="14" dictionary="SecurityDefinition">
-		<templateRef name="SecurityDefinitionHeader"/>
+	<template name="DefSecurityAltID" id="10" dictionary="DefSecurityAltID">
+		<typeRef name="DefSecurityAltID"/>
+		<string name="SecurityAltID" id="455" presence="optional">
+			<copy/>
+		</string>
+		<string name="SecurityAltIDSource" id="456" presence="optional">
+			<copy/>
+		</string>
+	</template>
 
+	<template name="NoUnderlyings" id="11" dictionary="NoUnderlyings">
+		<typeRef name="NoUnderlyings"/>
+		<string name="UnderlyingSymbol" id="311" presence="optional">
+			<copy/>
+		</string>
+	</template>
+
+	<template name="NoLegs" id="12" dictionary="NoLegs">
+		<typeRef name="NoLegs"/>
+		<string name="LegSymbol" id="600" presence="optional">
+			<copy/>
+		</string>
+		<decimal name="LegRatioQty" id="623" presence="optional">
+			<copy/>
+		</decimal>
+		<uInt32 name="LegSide" id="624" presence="optional">
+			<copy/>
+		</uInt32>
+	</template>
+
+	<template name="MarketSegment" id="13" dictionary="MarketSegment">
+		<typeRef name="MarketSegment"/>
+		<string name="MarketSegmentID" id="1300" presence="optional">
+			<copy/>
+		</string>
+	</template>
+
+	<template name="MDPartyIDs" id="16" dictionary="MDPartyIDs">
+		<typeRef name="MDPartyIDs"/>
+		<string name="PartyID" id="448" presence="optional">
+			<copy/>
+		</string>
+		<string name="PartyIDSource" id="447" presence="optional">
+			<copy/>
+		</string>
+		<uInt32 name="PartyRole" id="452" presence="optional">
+			<copy/>
+		</uInt32>
+	</template>
+
+	<template name="SecurityDefinitionMDEntries" id="29" dictionary="SecurityDefinitionMDEntries">
+		<typeRef name="SecurityDefinitionMDEntries"/>
+		<uInt32 name="MDSubBookType" id="1173" presence="optional">
+			<default value="1"/>
+		</uInt32>
+	</template>
+
+	<template name="NoInstrAttribs" id="30" dictionary="NoInstrAttribs">
+		<typeRef name="NoInstrAttribs"/>
+		<uInt32 name="InstrAttribType" id="871" presence="optional">
+			<copy/>
+		</uInt32>
+		<string name="InstrAttribValue" id="872" presence="optional">
+			<copy/>
+		</string>
+	</template>
+
+	<template name="NoStipulations" id="31" dictionary="NoStipulations">
+		<typeRef name="NoStipulations"/>
+		<string name="StipulationType" id="233" presence="optional">
+			<copy/>
+		</string>
+		<string name="StipulationValue" id="234" presence="optional">
+			<copy/>
+		</string>
+	</template>
+
+	<template name="NoPriceBandValues" id="32" dictionary="NoPriceBandValues">
+		<typeRef name="NoPriceBandValues"/>
+		<decimal name="HighPBLimitPrice" id="1149" presence="optional">
+			<copy/>
+		</decimal>
+		<decimal name="LowPBLimitPrice" id="1148" presence="optional">
+			<copy/>
+		</decimal>
+		<uInt32 name="PBPriceLimitType" id="1306" presence="optional">
+			<copy/>
+		</uInt32>
+	</template>
+
+	<template name="NoPriceBandLimits" id="33" dictionary="NoPriceBandLimits">
+		<typeRef name="NoPriceBandLimits"/>
+		<uInt32 name="PBPriceLimitUpdate" id="32028" presence="optional">
+			<copy/>
+		</uInt32>
+		<sequence name="PBValues" presence="optional">
+			<length name="PBNoPriceBandValues" id="32032"/>
+			<templateRef name="NoPriceBandValues"/>
+		</sequence>
+	</template>
+
+
+	<template name="SecurityDefinition" id="14" dictionary="SecurityDefinition">
+		<typeRef name="SecurityDefinition"/>
+		<templateRef name="SecurityDefinitionHeader"/>
 		<string name="ApplID" id="1180" presence="mandatory">
 			<copy/>
 		</string>
@@ -260,101 +341,106 @@
 		<string name="SecurityReqID" id="320" presence="optional">
 			<copy/>
 		</string>
-		<uInt32 name="SecurityResponseType" id="323" presence="optional"/>
-		<uInt32 name="LastRptRequested" id="912" presence="optional">
-			<copy/>
-		</uInt32>
-
-		<string name="LastFragment" id="893" presence="optional">
+		<uInt32 name="SecurityResponseType" id="323" presence="optional"></uInt32>
+		<string name="CorporateAction" id="292" presence="optional">
 			<copy/>
 		</string>
-
+		<string name="LastRptRequested" id="912" presence="optional">
+			<copy/>
+		</string>
 		<string name="Symbol" id="55" presence="optional">
 			<copy/>
 		</string>
-		<!-- defensive absorber: capture any vendor bytes appended to Symbol to avoid shifting into following fields -->
-		<string name="SymbolExt" presence="optional">
-			<tail/>
-		</string>
-
-		<string name="SecurityID" id="48" presence="optional">
+		<string name="SecurityStatus" id="965" presence="optional">
 			<copy/>
 		</string>
-		<string name="SecurityExchange" id="207" presence="optional">
-			<copy/>
-		</string>
-		<string name="SecurityDesc" id="107" presence="optional">
-			<copy/>
-		</string>
-		<!-- defensive absorber: capture any vendor bytes appended to SecurityDesc to avoid shifting into following fields -->
-		<string name="SecurityDescExt" presence="optional">
-			<tail/>
-		</string>
+		<sequence name="SecurityAltIDs" presence="optional">
+			<length name="NoSecurityAltID" id="454"/>
+			<templateRef name="DefSecurityAltID"/>
+		</sequence>
 		<string name="CFICode" id="461" presence="optional">
 			<copy/>
 		</string>
 		<string name="SecurityType" id="167" presence="optional">
 			<copy/>
 		</string>
-		<string name="Currency" id="15" presence="optional">
+		<string name="SecuritySubType" id="762" presence="optional">
 			<copy/>
 		</string>
-
+		<string name="MaturityDate" id="541" presence="optional">
+			<tail/>
+		</string>
+		<sequence name="NoUnderlyings" presence="optional">
+			<length name="NoUnderlyings" id="711"/>
+			<templateRef name="NoUnderlyings"/>
+		</sequence>
+		<uInt32 name="PutOrCall" id="201" presence="optional">
+			<copy/>
+		</uInt32>
+		<decimal name="StrikePrice" id="202" presence="optional">
+			<copy/>
+		</decimal>
+		<string name="Issuer" id="106" presence="optional">
+			<copy/>
+		</string>
+		<string name="IssueDate" id="225" presence="optional">
+			<tail/>
+		</string>
+		<decimal name="CouponRate" id="223" presence="optional">
+			<copy/>
+		</decimal>
+		<sequence name="NoLegs" presence="optional">
+			<length name="NoLegs" id="555"/>
+			<templateRef name="NoLegs"/>
+		</sequence>
 		<uInt32 name="PriceType" id="423" presence="optional">
 			<copy/>
 		</uInt32>
-		<decimal name="TickSize" id="562" presence="optional">
-			<copy/>
-		</decimal>
-		<uInt32 name="LotSize" id="561" presence="optional">
-			<copy/>
-		</uInt32>
-		<string name="TradingCurrency" id="1245" presence="optional">
-			<copy/>
-		</string>
-		<string name="SecurityStatus" id="965" presence="optional">
-			<copy/>
-		</string>
-
-		<!-- overall prefix absorber before SecurityAltIDs sequence to tolerate stray bytes -->
-		<string name="SecurityAltIDsPrefix" presence="optional">
-			<tail/>
-		</string>
-
-		<sequence name="SecurityAltIDs" presence="optional">
-			<length name="NoSecurityAltID" id="454"/>
-			<templateRef name="DefSecurityAltID"/>
-			<!-- sequence-level single tail absorber for vendor-defined trailing fields per SecurityAltIDs sequence -->
-			<string name="SecurityAltIDsExt" presence="optional">
-				<tail/>
-			</string>
-		</sequence>
-
-		<!-- overall absorber to tolerate unexpected vendor fields before MarketSegments -->
-		<string name="SecurityDefPreMarketSegmentsExt" presence="optional">
-			<copy/>
-		</string>
-
 		<sequence name="MarketSegments" presence="optional">
 			<length name="NoMarketSegments" id="1310"/>
 			<templateRef name="MarketSegment"/>
-			<string name="MarketSegmentExtra" presence="optional">
-				<copy/>
-			</string>
 		</sequence>
-
-		<string name="SettlType" id="63" presence="optional">
+		<string name="EXP CorporateAction" id="292" presence="optional">
 			<copy/>
 		</string>
-
-		<string name="SecurityDefExt1" presence="optional">
-			<tail/>
+		<string name="SecurityGroup" id="1151" presence="optional">
+			<copy/>
 		</string>
+		<sequence name="NoInstrAttribs" presence="optional">
+			<length name="NoInstrAttribs" id="870"/>
+			<templateRef name="NoInstrAttribs"/>
+		</sequence>
+		<sequence name="SecurityDefinitionMDEntries" presence="optional">
+			<length name="SecurityDefinitionMDEntries" id="268"/>
+			<templateRef name="SecurityDefinitionMDEntries"/>
+		</sequence>
+		<int32 name="ListMethod" id="1198" presence="optional">
+			<copy/>
+		</int32>
+		<uInt32 name="PartitionID" id="32034" presence="mandatory">
+			<copy/>
+		</uInt32>
+		<uInt32 name="ExerciseStyle" id="1194" presence="optional">
+			<copy/>
+		</uInt32>
+		<string name="MaturityMonthDate" id="200" presence="optional"></string>
+		<uInt32 name="SettlType" id="63" presence="optional">
+			<copy/>
+		</uInt32>
+		<templateRef name="StandardTrailer"/>
 	</template>
 
-	<!-- Security Status -->
+	<!-- SecurityStatus -->
+	<template name="SecurityStatusHeader">
+		<typeRef name="StandardHeader"/>
+		<string name="MessageType" id="35" presence="mandatory">
+			<constant value="f"/>
+		</string>
+		<templateRef name="StandardHeaderServerInitiated"/>
+	</template>
 
 	<template name="SecurityStatus" id="15" dictionary="SecurityStatus">
+		<typeRef name="SecurityStatus"/>
 		<templateRef name="SecurityStatusHeader"/>
 		<string name="ApplID" id="1180" presence="mandatory">
 			<copy/>
@@ -362,9 +448,6 @@
 		<uInt32 name="ApplSeqNum" id="1181" presence="mandatory">
 			<increment/>
 		</uInt32>
-		<string name="LastFragment" id="893" presence="optional">
-			<copy/>
-		</string>
 		<string name="Symbol" id="55" presence="mandatory">
 			<copy/>
 		</string>
@@ -383,38 +466,20 @@
 		<uInt32 name="HaltReason" id="327" presence="optional">
 			<copy/>
 		</uInt32>
-		<string name="SecurityStatusExt1" presence="optional">
-			<tail/>
-		</string>
 		<templateRef name="StandardTrailer"/>
 	</template>
 
-	<!-- End of authoritative content -->
-
-	<!-- Market Data Snapshot - Full Refresh (W) -->
+	<!-- MarketDataSnapshot -->
 	<template name="MarketDataSnapshotHeader">
 		<typeRef name="StandardHeader"/>
-		<string name="MsgType" id="35" presence="mandatory">
+		<string name="MessageType" id="35" presence="mandatory">
 			<constant value="W"/>
 		</string>
 		<templateRef name="StandardHeaderServerInitiated"/>
 	</template>
 
-	<template name="MDPartyID" id="16" dictionary="MDPartyID">
-		<typeRef name="MDPartyID"/>
-		<string name="PartyID" id="448" presence="optional">
-			<copy/>
-		</string>
-		<string name="PartyIDSource" id="447" presence="optional">
-			<copy/>
-		</string>
-		<uInt32 name="PartyRole" id="452" presence="optional">
-			<copy/>
-		</uInt32>
-	</template>
-
-	<template name="SnapshotMDEntry" id="17" dictionary="SnapshotMDEntry">
-		<typeRef name="SnapshotMDEntry"/>
+	<template name="SnapshotMDEntries" id="17" dictionary="SnapshotMDEntries">
+		<typeRef name="SnapshotMDEntries"/>
 		<string name="MDEntryType" id="269" presence="mandatory">
 			<copy/>
 		</string>
@@ -446,11 +511,11 @@
 			<copy/>
 		</uInt32>
 		<uInt32 name="MDPriceLevel" id="1023" presence="optional">
-			<copy/>
+			<copy value="0"/>
 		</uInt32>
 		<sequence name="PartyIDs" presence="optional">
 			<length name="NoPartyIDs" id="453"/>
-			<templateRef name="MDPartyID"/>
+			<templateRef name="MDPartyIDs"/>
 		</sequence>
 		<uInt32 name="OpenCloseIndicator" id="30002" presence="optional">
 			<copy/>
@@ -464,8 +529,8 @@
 		</sequence>
 	</template>
 
-	<template name="MDSnapshot" id="18" dictionary="MDSnapshot">
-		<typeRef name="MDSnapshot"/>
+	<template name="MarketDataSnapshot" id="18" dictionary="MarketDataSnapshot">
+		<typeRef name="MarketDataSnapshot"/>
 		<templateRef name="MarketDataSnapshotHeader"/>
 		<string name="AppID" id="1180" presence="mandatory">
 			<copy/>
@@ -477,15 +542,15 @@
 			<default value="3"/>
 		</uInt32>
 		<string name="LastFragment" id="893" presence="optional">
-			<copy/>
+			<copy value="Y"/>
 		</string>
 		<string name="MDReqID" id="262" presence="optional">
 			<copy/>
 		</string>
 		<uInt32 name="LastMsgSeqNumProcessed" id="369" presence="optional"></uInt32>
-		<uInt32 name="LastRptRequested" id="912" presence="optional">
+		<string name="LastRptRequested" id="912" presence="optional">
 			<copy/>
-		</uInt32>
+		</string>
 		<uInt32 name="MDSubOrderBookType" id="1173" presence="optional">
 			<default value="1"/>
 		</uInt32>
@@ -500,16 +565,17 @@
 			<copy/>
 		</uInt32>
 		<sequence name="SnapshotMDEntries" presence="mandatory">
-			<length name="NoMDEntries" id="268"/>
-			<templateRef name="SnapshotMDEntry"/>
+			<length name="SnapshotMDEntries" id="268"/>
+			<templateRef name="SnapshotMDEntries"/>
 		</sequence>
 		<templateRef name="StandardTrailer"/>
 	</template>
 
-	<!-- Market Data Incremental Refresh (X) -->
+	<!-- MarketDataIncrementalRefresh -->
+
 	<template name="MarketDataIncrementalRefreshHeader">
 		<typeRef name="MarketDataIncrementalRefreshHeader"/>
-		<string name="MsgType" id="35">
+		<string name="MessageType" id="35">
 			<constant value="X"/>
 		</string>
 		<templateRef name="StandardHeaderServerInitiated"/>
@@ -573,7 +639,7 @@
 		</uInt32>
 		<sequence name="PartyIDs" presence="optional">
 			<length name="NoPartyIDs" id="453"/>
-			<templateRef name="MDPartyID"/>
+			<templateRef name="MDPartyIDs"/>
 		</sequence>
 		<uInt32 name="TrdSubType" id="829" presence="optional">
 			<copy/>
@@ -620,9 +686,9 @@
 		<uInt32 name="TrdType" id="828" presence="optional">
 			<copy/>
 		</uInt32>
-		<string name="SettleType" id="63" presence="optional">
+		<uInt32 name="SettleType" id="63" presence="optional">
 			<copy/>
-		</string>
+		</uInt32>
 		<string name="SecondaryTradeID" id="1040" presence="optional">
 			<copy/>
 		</string>
@@ -678,10 +744,54 @@
 		<templateRef name="StandardTrailer"/>
 	</template>
 
-	<!-- News (B) -->
+
+	<!-- QuoteRequest -->
+	<template name="QuoteRequestHeader">
+		<typeRef name="StandardHeader"/>
+		<string name="MessageType" id="35" presence="mandatory">
+			<constant value="R"/>
+		</string>
+		<templateRef name="StandardHeaderServerInitiated"/>
+	</template>
+
+	<template name="Symbols" id="23" dictionary="Symbols">
+		<typeRef name="Symbols"/>
+		<string name="Symbol" id="55" presence="optional">
+			<copy/>
+		</string>
+		<uInt32 name="MDSubBookType" id="1173" presence="optional">
+			<default value="1"/>
+		</uInt32>
+		<!--		<string name="ProductComplex" id="1227" presence="optional"></string> -->
+	</template>
+
+	<template name="QuoteRequest" id="21" dictionary="QuoteRequest">
+		<typeRef name="QuoteRequest"/>
+		<templateRef name="QuoteRequestHeader"/>
+		<string name="ApplID" id="1180" presence="mandatory">
+			<copy/>
+		</string>
+		<uInt32 name="ApplSeqNum" id="1181" presence="optional">
+			<increment/>
+		</uInt32>
+		<string name="QuoteReqID" id="131" presence="mandatory"></string>
+		<sequence name="NoRelatedSym" presence="mandatory">
+			<length name="Symbols" id="146"/>
+			<templateRef name="Symbols"/>
+		</sequence>
+		<string name="Side" id="54" presence="optional">
+			<copy/>
+		</string>
+		<decimal name="OrderQty" id="38" presence="optional">
+			<copy/>
+		</decimal>
+		<templateRef name="StandardTrailer"/>
+	</template>
+
+	<!-- News -->
 	<template name="NewsHeader">
 		<typeRef name="NewsHeader"/>
-		<string name="MsgType" id="35" presence="mandatory">
+		<string name="MessageType" id="35" presence="mandatory">
 			<constant value="B"/>
 		</string>
 		<templateRef name="StandardHeaderServerInitiated"/>
@@ -690,23 +800,6 @@
 	<template name="NoLinesOfText" id="22" dictionary="NoLinesOfText">
 		<typeRef name="NoLinesOfText"/>
 		<string name="Text" id="58" presence="mandatory"></string>
-	</template>
-
-	<template name="NewsRelatedSymbol" id="23" dictionary="NewsRelatedSymbol">
-		<typeRef name="NewsRelatedSymbol"/>
-		<string name="Symbol" id="55" presence="optional">
-			<copy/>
-		</string>
-		<uInt32 name="MDSubOrderBookType" id="1173" presence="optional">
-			<default value="1"/>
-		</uInt32>
-	</template>
-
-	<template name="NewsRelatedUnderlyings" id="11" dictionary="NewsRelatedUnderlyings">
-		<typeRef name="NewsRelatedUnderlyings"/>
-		<string name="UnderlyingSymbol" id="311" presence="optional">
-			<copy/>
-		</string>
 	</template>
 
 	<template name="News" id="24" dictionary="News">
@@ -728,23 +821,28 @@
 		<string name="LastRptRequested" id="912" presence="optional">
 			<copy/>
 		</string>
-		<uInt32 name="NoLinesOfText" id="33"></uInt32>
-		<string name="Text" id="58"></string>
-		<sequence name="RelatedSymbols" presence="optional">
-			<length name="NoRelatedSym" id="146"/>
-			<templateRef name="NewsRelatedSymbol"/>
+		<sequence name="NoLinesOfText" presence="mandatory">
+			<!--<constant value="1"/> -->
+			<length name="NoLinesOfText" id="33"/>
+			<templateRef name="NoLinesOfText"/>
 		</sequence>
-		<sequence name="RelatedUnderlyings" presence="optional">
+		<sequence name="Symbols" presence="optional">
+			<length name="Symbols" id="146"/>
+			<templateRef name="Symbols"/>
+		</sequence>
+		<sequence name="NoUnderlyings" presence="optional">
 			<length name="NoUnderlyings" id="711"/>
-			<templateRef name="NewsRelatedUnderlyings"/>
+			<templateRef name="NoUnderlyings"/>
 		</sequence>
 		<templateRef name="StandardTrailer"/>
 	</template>
 
-	<!-- Market Data Request Reject (Y) -->
+	<!-- Need to add field 1227 field into quoterequest and News messages -->
+
+	<!-- MarketDataRequestReject -->
 	<template name="MarketDataRequestRejectHeader">
 		<typeRef name="MarketDataRequestRejectHeader"/>
-		<string name="MsgType" id="35" presence="mandatory">
+		<string name="MessageType" id="35" presence="mandatory">
 			<constant value="Y"/>
 		</string>
 		<templateRef name="StandardHeaderServerInitiated"/>
@@ -759,10 +857,10 @@
 		<templateRef name="StandardTrailer"/>
 	</template>
 
-	<!-- Business Message Reject (j) -->
+	<!-- BusinessMessageReject -->
 	<template name="BusinessMessageRejectHeader">
 		<typeRef name="StandardHeader"/>
-		<string name="MsgType" id="35" presence="mandatory">
+		<string name="MessageType" id="35">
 			<constant value="j"/>
 		</string>
 		<templateRef name="StandardHeaderServerInitiated"/>
@@ -779,10 +877,10 @@
 		<templateRef name="StandardTrailer"/>
 	</template>
 
-	<!-- Application Message Request Ack (BX) -->
+	<!-- ApplicationMessageRequestAck -->
 	<template name="ApplicationMessageRequestAckHeader">
 		<typeRef name="StandardHeader"/>
-		<string name="MsgType" id="35" presence="mandatory">
+		<string name="MessageType" id="35">
 			<constant value="BX"/>
 		</string>
 		<templateRef name="StandardHeaderServerInitiated"/>
@@ -798,13 +896,14 @@
 		<templateRef name="StandardTrailer"/>
 	</template>
 
-	<!-- Application Message Report (BY) -->
+	<!-- ApplicationMessageReport -->
 	<template name="ApplicationMessageReportHeader">
 		<typeRef name="StandardHeader"/>
-		<string name="MsgType" id="35" presence="mandatory">
+		<string name="MessageType" id="35">
 			<constant value="BY"/>
 		</string>
 		<templateRef name="StandardHeaderServerInitiated"/>
+
 	</template>
 
 	<template name="ApplicationMessageReport" id="28">
@@ -815,44 +914,5 @@
 		<uInt32 name="ApplReportType" id="1426" presence="mandatory"></uInt32>
 		<templateRef name="StandardTrailer"/>
 	</template>
-
-	<template name="ApplicationMessageRequestHeader">
-		<typeRef name="ApplicationMessageRequestHeader"/>
-		<string name="MsgType" id="35" presence="mandatory"></string>
-		<templateRef name="StandardHeaderClientInitiated"/>
-	</template>
-
-	<template name="NoApplID" id="8" dictionary="NoApplID">
-		<typeRef name="NoApplID"/>
-		<string name="RefApplID" id="1355" presence="optional"></string>
-		<uInt32 name="ApplBegSeqNum" id="1182" presence="optional"></uInt32>
-		<uInt32 name="ApplEndSeqNum" id="1183" presence="optional"></uInt32>
-	</template>
-
-	<template name="ApplicationMessageRequest" id="9" dictionary="ApplicationMessageRequest">
-		<typeRef name="ApplicationMessageRequest"/>
-		<templateRef name="ApplicationMessageRequestHeader"/>
-		<string name="ApplReqID" id="1346" presence="mandatory"></string>
-		<uInt32 name="ApplReqType" id="1347" presence="mandatory"></uInt32>
-		<sequence name="NoApplIDs" presence="optional">
-			<length name="NoApplIDsl" id="1351"/>
-			<templateRef name="NoApplID"/>
-		</sequence>
-		<templateRef name="StandardTrailer"/>
-	</template>
-
-
-	<!-- END: authoritative FAST_TEMPLATE_2025.xml content -->
-
-	<!-- BEGIN: unique FAST_TEMPLATE.xml content -->
-
-	<template name="MDEntryTypeT5" id="9996">
-		<typeRef name="MDEntryType"/>
-		<string name="MDEntryType" id="269" presence="optional"></string>
-		<string name="MDEntryTime" id="273" presence="optional"></string>
-		<uInt32 name="MDBookType" id="1021" presence="optional"></uInt32>
-	</template>
-
-	<!-- END: unique FAST_TEMPLATE.xml content -->
 
 </templates>
