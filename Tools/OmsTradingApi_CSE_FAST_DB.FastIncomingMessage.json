@@ -1,0 +1,2600 @@
+[{
+  "_id": {
+    "$oid": "6b238977cb013df01dbdd77d"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38780,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:04:23.979Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6000,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6000\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1661\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.8\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1662\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3262.25\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1663\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"412\"},\"MDEntrySize\":{\"Value\":\"412\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:04:23.903641\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDQ6MjMuOTAzNjSxsS7xgICAgICDH39/f3/8zoBCWFBIQVJNwf8CALyAgICAgICAgICAgAz+gICAgICAgICAgICAgICAgICAgICAgICAEgDA8/4TdNGAgIASIMD1gQOcgQOcgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:04:23.979Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238977cb013df01dbdd776"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38742,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:04:23.961Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6151,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6151\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1661\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.8\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1662\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkST\"},\"MDEntryPx\":{\"Value\":\"3262.25\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1663\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkST\"},\"MDEntryPx\":{\"Value\":\"412\"},\"MDEntrySize\":{\"Value\":\"412\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:04:23.903684\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDQ6MjMuOTAzNji0sTCIgICAgICDH39/f3/8zoBCWFBIQVJNwf8CALyAgICAgICAgICAgAz+gICAgICAgICAgICAgICAgICAgICAgICAEgDA8/4TdNGAgIASIMD1gQOcgQOcgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:04:23.961Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238977cb013df01dbdd773"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38779,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:04:23.946Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5999,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5999\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1660\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.8\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:04:23.903131\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f8CUMjAyNjEyMTctMDc6MDQ6MjMuOTAzMTOxsS7wg4CAgIEff39/f/ywgEJYUEhBUk3B/wIAvICAgYGAgICAgoCCgAz9gICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:04:23.946Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238977cb013df01dbdd770"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38741,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:04:23.933Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6150,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6150\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1660\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkST\"},\"MDEntryPx\":{\"Value\":\"3282.8\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:04:23.903140\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "e8CUMjAyNjEyMTctMDc6MDQ6MjMuOTAzMTSwsTCHgICAgR9/P39//LBPMFRyUHBKcHZrU9RCWFBIQVJNwf8CALyAgIGBgICAgICCgAz9gICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:04:23.933Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23896dcb013df01dbdd729"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38740,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:04:13.235Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6149,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6149\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1657\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.7\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1658\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSS\"},\"MDEntryPx\":{\"Value\":\"3262.2\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1659\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSS\"},\"MDEntryPx\":{\"Value\":\"411\"},\"MDEntrySize\":{\"Value\":\"411\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:04:13.017530\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDQ6MTMuMDE3NTOwsTCGgICAgICDH39/f3/8zoBCWFBIQVJNwf8CALuAgICAgICAgICAgAz6gICAgICAgICAgICAgICAgICAgICAgICAEgDA8/8Bfu6AgIASIMD1gQObgQObgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:04:13.235Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23896dcb013df01dbdd722"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38778,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:04:13.218Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5998,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5998\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1657\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.7\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1658\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3262.2\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1659\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"411\"},\"MDEntrySize\":{\"Value\":\"411\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:04:13.017522\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDQ6MTMuMDE3NTKysS7vgICAgICDH39/f3/8zoBCWFBIQVJNwf8CALuAgICAgICAgICAgAz6gICAgICAgICAgICAgICAgICAgICAgICAEgDA8/8Bfu6AgIASIMD1gQObgQObgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:04:13.218Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23896dcb013df01dbdd71f"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38739,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:04:13.206Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6148,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6148\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1656\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSS\"},\"MDEntryPx\":{\"Value\":\"3282.7\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:04:13.016961\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "e8CUMjAyNjEyMTctMDc6MDQ6MTMuMDE2OTaxsTCFgICAgR9/P39//LBPMFRyUHBKcHZrU9NCWFBIQVJNwf8CALuAgIGBgICAgICCgAz5gICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:04:13.206Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23896dcb013df01dbdd71c"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38777,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:04:13.189Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5997,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5997\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1656\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.7\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:04:13.016985\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f8CUMjAyNjEyMTctMDc6MDQ6MTMuMDE2OTi1sS7ug4CAgIEff39/f/ywgEJYUEhBUk3B/wIAu4CAgYGAgICAgoCCgAz5gICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:04:13.190Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238962cb013df01dbdd6c9"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38738,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:04:02.538Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6147,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6147\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1653\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.6\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1654\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSR\"},\"MDEntryPx\":{\"Value\":\"3262.15\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1655\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSR\"},\"MDEntryPx\":{\"Value\":\"410\"},\"MDEntrySize\":{\"Value\":\"410\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:04:02.218841\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDQ6MDIuMjE4ODSxsTCEgICAgICDH39/f3/8zoBCWFBIQVJNwf8CALqAgICAgICAgICAgAz2gICAgICAgICAgICAgICAgICAgICAgICAEgDA8/4TdMeAgIASIMD1gqmCqYCAgA==",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:04:02.538Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238962cb013df01dbdd6c2"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38776,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:04:02.521Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5996,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5996\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1653\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.6\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1654\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3262.15\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1655\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"410\"},\"MDEntrySize\":{\"Value\":\"410\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:04:02.218839\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDQ6MDIuMjE4ODO5sS7tgICAgICDH39/f3/8zoBCWFBIQVJNwf8CALqAgICAgICAgICAgAz2gICAgICAgICAgICAgICAgICAgICAgICAEgDA8/4TdMeAgIASIMD1gqmCqYCAgA==",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:04:02.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238962cb013df01dbdd6bf"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38737,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:04:02.509Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6146,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6146\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1652\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSR\"},\"MDEntryPx\":{\"Value\":\"3282.6\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:04:02.218326\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "e8CUMjAyNjEyMTctMDc6MDQ6MDIuMjE4MzK2sTCDgICAgR9/P39//LBPMFRyUHBKcHZrU9JCWFBIQVJNwf8CALqAgIGBgICAgICCgAz1gICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:04:02.509Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238962cb013df01dbdd6bc"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38775,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:04:02.492Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5995,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5995\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1652\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.6\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:04:02.218335\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f8CUMjAyNjEyMTctMDc6MDQ6MDIuMjE4MzO1sS7sg4CAgIEff39/f/ywgEJYUEhBUk3B/wIAuoCAgYGAgICAgoCCgAz1gICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:04:02.492Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238955cb013df01dbdd66e"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38736,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:03:49.326Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-07:03:49.073417\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDc6MDM6NDkuMDczNDG3sTCC",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:03:49.326Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238955cb013df01dbdd66c"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38774,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:03:49.323Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-07:03:49.072868\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDc6MDM6NDkuMDcyODa4sS7r",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:03:49.323Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238941cb013df01dbdd5eb"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38773,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:03:29.585Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5994,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5994\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1649\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.5\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1650\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3262.1\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1651\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"409\"},\"MDEntrySize\":{\"Value\":\"409\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:03:29.072343\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDM6MjkuMDcyMzSzsS7rgICAgICDH39/f3/8zoBCWFBIQVJNwf8CALmAgICAgICAgICAgAzygICAgICAgICAgICAgICAgICAgICAgICAEgDA8/8Bfu2AgIASIMD1gQOZgQOZgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:03:29.585Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238941cb013df01dbdd5e4"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38735,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:03:29.567Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6145,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6145\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1649\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.5\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1650\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSQ\"},\"MDEntryPx\":{\"Value\":\"3262.1\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1651\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSQ\"},\"MDEntryPx\":{\"Value\":\"409\"},\"MDEntrySize\":{\"Value\":\"409\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:03:29.072304\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDM6MjkuMDcyMzC0sTCCgICAgICDH39/f3/8zoBCWFBIQVJNwf8CALmAgICAgICAgICAgAzygICAgICAgICAgICAgICAgICAgICAgICAEgDA8/8Bfu2AgIASIMD1gQOZgQOZgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:03:29.567Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238941cb013df01dbdd5e1"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38772,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:03:29.552Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5993,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5993\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1648\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.5\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:03:29.071950\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f8CUMjAyNjEyMTctMDc6MDM6MjkuMDcxOTWwsS7qg4CAgIEff39/f/ywgEJYUEhBUk3B/wIAuYCAgYGAgICAgoCCgAzxgICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:03:29.552Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238941cb013df01dbdd5de"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38734,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:03:29.539Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6144,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6144\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1648\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSQ\"},\"MDEntryPx\":{\"Value\":\"3282.5\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:03:29.071800\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "e8CUMjAyNjEyMTctMDc6MDM6MjkuMDcxODCwsTCBgICAgR9/P39//LBPMFRyUHBKcHZrU9FCWFBIQVJNwf8CALmAgIGBgICAgICCgAzxgICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:03:29.539Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238935cb013df01dbdd58b"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38771,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:03:17.849Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5992,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5992\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1645\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.4\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1646\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3262.05\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1647\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"408\"},\"MDEntrySize\":{\"Value\":\"408\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:03:17.549719\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDM6MTcuNTQ5NzG5sS7pgICAgICDH39/f3/8zoBCWFBIQVJNwf8CALiAgICAgICAgICAgAzugICAgICAgICAgICAgICAgICAgICAgICAEgDA8/4TdL2AgIASIMD1gQOYgQOYgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:03:17.849Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238935cb013df01dbdd584"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38733,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:03:17.831Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6143,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6143\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1645\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.4\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1646\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSP\"},\"MDEntryPx\":{\"Value\":\"3262.05\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1647\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSP\"},\"MDEntryPx\":{\"Value\":\"408\"},\"MDEntrySize\":{\"Value\":\"408\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:03:17.549851\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDM6MTcuNTQ5ODWxsTCAgICAgICDH39/f3/8zoBCWFBIQVJNwf8CALiAgICAgICAgICAgAzugICAgICAgICAgICAgICAgICAgICAgICAEgDA8/4TdL2AgIASIMD1gQOYgQOYgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:03:17.831Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238935cb013df01dbdd581"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38770,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:03:17.817Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5991,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5991\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1644\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.4\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:03:17.549312\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f8CUMjAyNjEyMTctMDc6MDM6MTcuNTQ5MzGysS7og4CAgIEff39/f/ywgEJYUEhBUk3B/wIAuICAgYGAgICAgoCCgAztgICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:03:17.817Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238935cb013df01dbdd57e"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38732,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:03:17.804Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6142,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6142\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1644\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSP\"},\"MDEntryPx\":{\"Value\":\"3282.4\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:03:17.549324\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "e8CUMjAyNjEyMTctMDc6MDM6MTcuNTQ5MzK0sS//gICAgR9/P39//LBPMFRyUHBKcHZrU9BCWFBIQVJNwf8CALiAgIGBgICAgICCgAztgICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:03:17.804Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23892acb013df01dbdd537"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38769,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:03:06.709Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5990,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5990\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1641\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.3\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1642\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3262\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1643\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"407\"},\"MDEntrySize\":{\"Value\":\"407\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:03:06.519079\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDM6MDYuNTE5MDe5sS7ngICAgICDH39/f3/8zoBCWFBIQVJNwf8CALeAgICAgICAgICAgAzqgICAgICAgICAgICAgICAgICAgICAgICAEgDA84EZvoCAgBIgwPWBA5eBA5eAgIA=",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:03:06.709Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23892acb013df01dbdd530"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38731,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:03:06.691Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6141,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6141\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1641\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.3\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1642\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSO\"},\"MDEntryPx\":{\"Value\":\"3262\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1643\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSO\"},\"MDEntryPx\":{\"Value\":\"407\"},\"MDEntrySize\":{\"Value\":\"407\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:03:06.518986\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDM6MDYuNTE4OTi2sS/+gICAgICDH39/f3/8zoBCWFBIQVJNwf8CALeAgICAgICAgICAgAzqgICAgICAgICAgICAgICAgICAgICAgICAEgDA84EZvoCAgBIgwPWBA5eBA5eAgIA=",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:03:06.691Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23892acb013df01dbdd52d"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38768,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:03:06.676Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5989,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5989\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1640\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.3\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:03:06.518496\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f8CUMjAyNjEyMTctMDc6MDM6MDYuNTE4NDm2sS7mg4CAgIEff39/f/ywgEJYUEhBUk3B/wIAt4CAgYGAgICAgoCCgAzpgICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:03:06.676Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23892acb013df01dbdd52a"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38730,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:03:06.663Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6140,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6140\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1640\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSO\"},\"MDEntryPx\":{\"Value\":\"3282.3\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:03:06.518465\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "e8CUMjAyNjEyMTctMDc6MDM6MDYuNTE4NDa1sS/9gICAgR9/P39//LBPMFRyUHBKcHZrU89CWFBIQVJNwf8CALeAgIGBgICAgICCgAzpgICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:03:06.664Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23891fcb013df01dbdd4d7"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38767,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:55.528Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5988,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5988\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1637\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.2\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1638\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3261.95\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1639\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"406\"},\"MDEntrySize\":{\"Value\":\"406\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:02:55.368798\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDI6NTUuMzY4Nzm4sS7lgICAgICDH39/f3/8zoBCWFBIQVJNwf8CALaAgICAgICAgICAgAzmgICAgICAgICAgICAgICAgICAgICAgICAEgDA8/4TdLOAgIASIMD1gQOWgQOWgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:55.528Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23891fcb013df01dbdd4d0"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38729,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:55.511Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6139,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6139\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1637\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.2\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1638\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSN\"},\"MDEntryPx\":{\"Value\":\"3261.95\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1639\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSN\"},\"MDEntryPx\":{\"Value\":\"406\"},\"MDEntrySize\":{\"Value\":\"406\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:02:55.368738\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDI6NTUuMzY4NzO4sS/8gICAgICDH39/f3/8zoBCWFBIQVJNwf8CALaAgICAgICAgICAgAzmgICAgICAgICAgICAgICAgICAgICAgICAEgDA8/4TdLOAgIASIMD1gQOWgQOWgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:55.511Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23891fcb013df01dbdd4cd"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38766,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:55.496Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5987,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5987\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1636\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.2\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:02:55.367408\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f8CUMjAyNjEyMTctMDc6MDI6NTUuMzY3NDC4sS7kg4CAgIEff39/f/ywgEJYUEhBUk3B/wIAtoCAgYGAgICAgoCCgAzlgICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:55.496Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23891fcb013df01dbdd4ca"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38728,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:55.483Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6138,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6138\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1636\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSN\"},\"MDEntryPx\":{\"Value\":\"3282.2\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:02:55.367342\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "e8CUMjAyNjEyMTctMDc6MDI6NTUuMzY3MzSysS/7gICAgR9/P39//LBPMFRyUHBKcHZrU85CWFBIQVJNwf8CALaAgIGBgICAgICCgAzlgICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:55.483Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238914cb013df01dbdd483"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38727,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:44.348Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6137,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6137\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1633\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.1\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1634\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSM\"},\"MDEntryPx\":{\"Value\":\"3261.9\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1635\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSM\"},\"MDEntryPx\":{\"Value\":\"405\"},\"MDEntrySize\":{\"Value\":\"405\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:02:43.872924\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDI6NDMuODcyOTK0sS/6gICAgICDH39/f3/8zoBCWFBIQVJNwf8CALWAgICAgICAgICAgAzigICAgICAgICAgICAgICAgICAgICAgICAEgDA8/8BfuuAgIASIMD1gQOVgQOVgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:44.349Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238914cb013df01dbdd47c"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38765,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:44.332Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5986,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5986\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1633\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.1\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1634\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3261.9\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1635\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"405\"},\"MDEntrySize\":{\"Value\":\"405\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:02:43.872834\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDI6NDMuODcyODO0sS7jgICAgICDH39/f3/8zoBCWFBIQVJNwf8CALWAgICAgICAgICAgAzigICAgICAgICAgICAgICAgICAgICAgICAEgDA8/8BfuuAgIASIMD1gQOVgQOVgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:44.332Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238914cb013df01dbdd479"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38726,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:44.320Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6136,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6136\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1632\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSM\"},\"MDEntryPx\":{\"Value\":\"3282.1\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:02:43.872250\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "e8CUMjAyNjEyMTctMDc6MDI6NDMuODcyMjWwsS/5gICAgR9/P39//LBPMFRyUHBKcHZrU81CWFBIQVJNwf8CALWAgIGBgICAgICCgAzhgICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:44.320Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238914cb013df01dbdd476"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38764,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:44.305Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5985,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5985\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1632\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282.1\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:02:43.872250\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f8CUMjAyNjEyMTctMDc6MDI6NDMuODcyMjWwsS7ig4CAgIEff39/f/ywgEJYUEhBUk3B/wIAtYCAgYGAgICAgoCCgAzhgICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:44.305Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23890acb013df01dbdd42f"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38763,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:34.166Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5984,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5984\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1629\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1630\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3261.85\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1631\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"404\"},\"MDEntrySize\":{\"Value\":\"404\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:02:33.838792\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDI6MzMuODM4NzmysS7hgICAgICDH39/f3/8zoBCWFBIQVJNwYEZ0oCAgICAgICAgICADN6AgICAgICAgICAgICAgICAgICAgICAgIASAMDz/hN0qYCAgBIgwPWBA5SBA5SAgIA=",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:34.166Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23890acb013df01dbdd428"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38725,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:34.148Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6135,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6135\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1629\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1630\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSL\"},\"MDEntryPx\":{\"Value\":\"3261.85\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1631\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSL\"},\"MDEntryPx\":{\"Value\":\"404\"},\"MDEntrySize\":{\"Value\":\"404\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:02:33.838915\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDI6MzMuODM4OTG1sS/4gICAgICDH39/f3/8zoBCWFBIQVJNwYEZ0oCAgICAgICAgICADN6AgICAgICAgICAgICAgICAgICAgICAgIASAMDz/hN0qYCAgBIgwPWBA5SBA5SAgIA=",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:34.148Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23890acb013df01dbdd41f"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38762,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:34.134Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5983,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5983\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1628\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3282\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:02:33.838294\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f8CUMjAyNjEyMTctMDc6MDI6MzMuODM4Mjm0sS7gg4CAgIEff39/f/ywgEJYUEhBUk3BgRnSgICBgYCAgICCgIKADN2AgICAgICAgICAgICAgICAgICAgICAgIA=",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:34.134Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23890acb013df01dbdd41c"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38724,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:34.121Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6134,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6134\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1628\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSL\"},\"MDEntryPx\":{\"Value\":\"3282\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:02:33.838274\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "e8CUMjAyNjEyMTctMDc6MDI6MzMuODM4Mje0sS/3gICAgR9/P39//LBPMFRyUHBKcHZrU8xCWFBIQVJNwYEZ0oCAgYGAgICAgIKADN2AgICAgICAgICAgICAgICAgICAgICAgIA=",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:34.121Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388ffcb013df01dbdd3cf"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38761,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:23.459Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5982,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5982\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1625\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3281.9\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1626\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3261.8\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1627\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"403\"},\"MDEntrySize\":{\"Value\":\"403\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:02:23.337739\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDI6MjMuMzM3NzO5sS7fgICAgICDH39/f3/8zoBCWFBIQVJNwf8CALOAgICAgICAgICAgAzagICAgICAgICAgICAgICAgICAgICAgICAEgDA8/8BfuqAgIASIMD1gQOTgQOTgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:23.459Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388ffcb013df01dbdd3c8"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38723,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:23.441Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6133,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6133\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1625\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3281.9\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1626\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSK\"},\"MDEntryPx\":{\"Value\":\"3261.8\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1627\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSK\"},\"MDEntryPx\":{\"Value\":\"403\"},\"MDEntrySize\":{\"Value\":\"403\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:02:23.336480\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDI6MjMuMzM2NDiwsS/2gICAgICDH39/f3/8zoBCWFBIQVJNwf8CALOAgICAgICAgICAgAzagICAgICAgICAgICAgICAgICAgICAgICAEgDA8/8BfuqAgIASIMD1gQOTgQOTgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:23.441Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388ffcb013df01dbdd3c5"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38760,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:23.427Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5981,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5981\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1624\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3281.9\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:02:23.337613\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f8CUMjAyNjEyMTctMDc6MDI6MjMuMzM3NjGzsS7eg4CAgIEff39/f/ywgEJYUEhBUk3B/wIAs4CAgYGAgICAgoCCgAzZgICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:23.427Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388ffcb013df01dbdd3c2"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38722,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:23.414Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6132,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6132\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1624\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSK\"},\"MDEntryPx\":{\"Value\":\"3281.9\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:02:23.335831\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "e8CUMjAyNjEyMTctMDc6MDI6MjMuMzM1ODOxsS/1gICAgR9/P39//LBPMFRyUHBKcHZrU8tCWFBIQVJNwf8CALOAgIGBgICAgICCgAzZgICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:23.415Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388f2cb013df01dbdd374"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38721,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:10.245Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-07:02:10.092225\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDc6MDI6MTAuMDkyMjK1sS/0",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:10.245Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388f2cb013df01dbdd372"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38759,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:02:10.243Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-07:02:10.091933\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDc6MDI6MTAuMDkxOTOzsS7d",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:02:10.243Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388decb013df01dbdd2f1"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38758,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:01:50.488Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5980,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5980\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1621\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3281.8\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1622\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3261.75\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1623\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"402\"},\"MDEntrySize\":{\"Value\":\"402\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:01:50.090890\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDE6NTAuMDkwODmwsS7dgICAgICDH39/f3/8zoBCWFBIQVJNwf8CALKAgICAgICAgICAgAzWgICAgICAgICAgICAgICAgICAgICAgICAEgDA8/4TdJ+AgIASIMD1gQOSgQOSgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:01:50.488Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388decb013df01dbdd2ea"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38720,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:01:50.470Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6131,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6131\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1621\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3281.8\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1622\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSJ\"},\"MDEntryPx\":{\"Value\":\"3261.75\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1623\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSJ\"},\"MDEntryPx\":{\"Value\":\"402\"},\"MDEntrySize\":{\"Value\":\"402\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:01:50.091596\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDE6NTAuMDkxNTm2sS/0gICAgICDH39/f3/8zoBCWFBIQVJNwf8CALKAgICAgICAgICAgAzWgICAgICAgICAgICAgICAgICAgICAgICAEgDA8/4TdJ+AgIASIMD1gQOSgQOSgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:01:50.470Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388decb013df01dbdd2e7"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38757,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:01:50.455Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5979,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5979\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1620\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3281.8\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:01:50.090402\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f8CUMjAyNjEyMTctMDc6MDE6NTAuMDkwNDCysS7cg4CAgIEff39/f/ywgEJYUEhBUk3B/wIAsoCAgYGAgICAgoCCgAzVgICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:01:50.455Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388decb013df01dbdd2e4"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38719,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:01:50.441Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6130,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6130\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1620\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSJ\"},\"MDEntryPx\":{\"Value\":\"3281.8\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:01:50.090364\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "e8CUMjAyNjEyMTctMDc6MDE6NTAuMDkwMza0sS/zgICAgR9/P39//LBPMFRyUHBKcHZrU8pCWFBIQVJNwf8CALKAgIGBgICAgICCgAzVgICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:01:50.441Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388d1cb013df01dbdd296"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38718,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:01:37.760Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-07:01:37.510407\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDc6MDE6MzcuNTEwNDC3sS/y",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:01:37.760Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388d1cb013df01dbdd294"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38756,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:01:37.758Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-07:01:37.509845\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDc6MDE6MzcuNTA5ODS1sS7b",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:01:37.758Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388bdcb013df01dbdd213"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38717,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:01:17.992Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6129,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6129\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1617\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3281.7\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1618\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSI\"},\"MDEntryPx\":{\"Value\":\"3261.7\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1619\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSI\"},\"MDEntryPx\":{\"Value\":\"401\"},\"MDEntrySize\":{\"Value\":\"401\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:01:17.509841\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDE6MTcuNTA5ODSxsS/ygICAgICDH39/f3/8zoBCWFBIQVJNwf8CALGAgICAgICAgICAgAzSgICAgICAgICAgICAgICAgICAgICAgICAEgDA8/8BfumAgIASIMD1gQORgQORgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:01:17.992Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388bdcb013df01dbdd20c"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38755,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:01:17.975Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5978,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5978\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1617\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"N\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3281.7\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":null,\"MDPriceLevel\":null,\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1618\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3261.7\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1619\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"401\"},\"MDEntrySize\":{\"Value\":\"401\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:01:17.509394\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f+CUMjAyNjEyMTctMDc6MDE6MTcuNTA5Mzm0sS7bgICAgICDH39/f3/8zoBCWFBIQVJNwf8CALGAgICAgICAgICAgAzSgICAgICAgICAgICAgICAgICAgICAgICAEgDA8/8BfumAgIASIMD1gQORgQORgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:01:17.975Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388bdcb013df01dbdd209"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38716,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:01:17.963Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 6128,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"6128\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1616\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkSI\"},\"MDEntryPx\":{\"Value\":\"3281.7\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:01:17.509696\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "e8CUMjAyNjEyMTctMDc6MDE6MTcuNTA5Njm2sS/xgICAgR9/P39//LBPMFRyUHBKcHZrU8lCWFBIQVJNwf8CALGAgIGBgICAgICCgAzRgICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:01:17.963Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388bdcb013df01dbdd206"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38754,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:01:17.947Z"
+  },
+  "TemplateId": 20,
+  "MsgType": "X",
+  "MsgName": "MDIncrementalRefresh",
+  "ServerId": "1",
+  "SeqNum": 5977,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":{\"Value\":\"5977\"},\"MDReqID\":null,\"LastRptRequested\":null,\"IncRefMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDUpdateAction\":{\"Value\":\"0\"},\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"BXPHARMA\"},\"MDEntryDate\":null,\"MDEntryTime\":null,\"TradeCondition\":null,\"MatchType\":null,\"MDQuoteType\":null,\"RptSeq\":{\"Value\":\"1616\"},\"TrdSubType\":null,\"MDStatType\":null,\"Yield\":null,\"LastParPx\":null,\"SecurityAltID\":null,\"SecurityAltIDSource\":null,\"Currency\":null,\"MDmkt\":null,\"MDEntryType\":{\"Value\":\"0\"},\"MDEntryID\":null,\"MDEntryPx\":{\"Value\":\"3281.7\"},\"MDEntrySize\":{\"Value\":\"1\"},\"NumberOfOrders\":{\"Value\":\"1\"},\"MDEntryPositionNo\":null,\"MDPriceLevel\":{\"Value\":\"1\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDIncrementalRefresh\",\"TemplateId\":20,\"MsgType\":{\"Value\":\"X\"},\"SendingTime\":{\"Value\":\"20261217-07:01:17.508869\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "f8CUMjAyNjEyMTctMDc6MDE6MTcuNTA4ODa5sS7ag4CAgIEff39/f/ywgEJYUEhBUk3B/wIAsYCAgYGAgICAgoCCgAzRgICAgICAgICAgICAgICAgICAgICAgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:01:17.947Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388b3cb013df01dbdd1b8"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38715,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:01:07.296Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-07:01:07.020829\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDc6MDE6MDcuMDIwODK5sS/w",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:01:07.296Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2388b3cb013df01dbdd1b6"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38753,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:01:07.294Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-07:01:07.020857\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDc6MDE6MDcuMDIwODW3sS7Z",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:01:07.294Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23889fcb013df01dbdd146"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38752,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:00:47.541Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-07:00:47.020635\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDc6MDA6NDcuMDIwNjO1sS7Z",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:00:47.541Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23889fcb013df01dbdd144"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38714,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:00:47.538Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-07:00:47.020169\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDc6MDA6NDcuMDIwMTa5sS/w",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:00:47.538Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23888bcb013df01dbdd0c3"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38751,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:00:27.217Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-07:00:27.020727\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDc6MDA6MjcuMDIwNzK3sS7Z",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:00:27.217Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23888bcb013df01dbdd0c0"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38713,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:00:27.215Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-07:00:27.020718\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDc6MDA6MjcuMDIwNzG4sS/w",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:00:27.215Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238877cb013df01dbdd04a"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38750,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:00:07.403Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-07:00:07.020963\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDc6MDA6MDcuMDIwOTazsS7Z",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:00:07.403Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238877cb013df01dbdd048"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38712,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T07:00:07.400Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-07:00:07.020772\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDc6MDA6MDcuMDIwNzeysS/w",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T07:00:07.400Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238863cb013df01dbdcfcc"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38749,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:59:47.182Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-06:59:47.020493\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDY6NTk6NDcuMDIwNDmzsS7Z",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:59:47.182Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238863cb013df01dbdcfca"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38711,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:59:47.179Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-06:59:47.019870\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDY6NTk6NDcuMDE5ODewsS/w",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:59:47.179Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23884fcb013df01dbdcf4e"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38710,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:59:27.403Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-06:59:27.020904\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDY6NTk6MjcuMDIwOTC0sS/w",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:59:27.403Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23884fcb013df01dbdcf4c"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38748,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:59:27.401Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-06:59:27.020930\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDY6NTk6MjcuMDIwOTOwsS7Z",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:59:27.401Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23883bcb013df01dbdced0"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38747,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:59:07.180Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-06:59:07.021109\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDY6NTk6MDcuMDIxMTC5sS7Z",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:59:07.180Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b23883bcb013df01dbdcece"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38709,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:59:07.177Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-06:59:07.020867\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDY6NTk6MDcuMDIwODa3sS/w",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:59:07.177Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdce52"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38746,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.438Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-06:58:47.020835\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDY6NTg6NDcuMDIwODO1sS7Z",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.438Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdce50"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38708,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.436Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-06:58:47.020752\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDY6NTg6NDcuMDIwNzWysS/w",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.436Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdce4e"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38745,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.434Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-06:58:27.020901\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDY6NTg6MjcuMDIwOTCxsS7Z",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.434Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdce4c"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38707,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.432Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-06:58:27.020621\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDY6NTg6MjcuMDIwNjKxsS/w",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.432Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdce4a"
+  },
+  "Channel": "1",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 38706,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.430Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-06:58:07.020647\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDY6NTg6MDcuMDIwNjS3sS/w",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.430Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdce48"
+  },
+  "Channel": "5",
+  "FeedType": "MarketByPrice",
+  "PacketNum": 38744,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.428Z"
+  },
+  "TemplateId": 3,
+  "MsgType": "0",
+  "MsgName": "Heartbeat",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"Name\":\"Heartbeat\",\"TemplateId\":3,\"MsgType\":{\"Value\":\"0\"},\"SendingTime\":{\"Value\":\"20261217-06:58:07.020571\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "wIOwMjAyNjEyMTctMDY6NTg6MDcuMDIwNTexsS7Z",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.428Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdce43"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962842,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.418Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":{\"Value\":\"Y\"},\"MDSubOrderBookType\":{\"Value\":\"7\"},\"Symbol\":{\"Value\":\"SKTRIMS\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"z\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.665605\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "JOA2MLWAL/DZiICBgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.418Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdce3e"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962841,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.407Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"SKTRIMS\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"z\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.665551\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "pDU1sYAv8ICBgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.407Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdce39"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962840,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.397Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"100\"},\"Symbol\":{\"Value\":\"SKTRIMS\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"z\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.665494\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "JKA5tIAv8OWAgYCAgA==",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.397Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdce34"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962839,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.387Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"102\"},\"Symbol\":{\"Value\":\"SKTRIMS\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"z\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.665455\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "JKA1tYAv8OeAgcD6gIA=",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.387Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdce2f"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962838,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.376Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"7\"},\"Symbol\":{\"Value\":\"SKTRIMS\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"J\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.665405\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "IKA0MLUv8IiAgYCAgA==",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.376Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdce2a"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962837,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.365Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"SKTRIMS\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"J\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.665354\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "oDM1tC/wgIGAgIA=",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdce25"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962836,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.354Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"100\"},\"Symbol\":{\"Value\":\"SKTRIMS\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"J\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.665296\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "IKA5ti/w5YCBgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.354Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdce20"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962835,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.343Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"102\"},\"Symbol\":{\"Value\":\"SKTRIMS\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"J\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.665241\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "ILgyNLEv8OdTS1RSSU3TgAHIgcDKgIA=",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.343Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdce15"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962834,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.321Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"7\"},\"Symbol\":{\"Value\":\"YPL\"},\"RptSeq\":{\"Value\":\"15\"},\"MDSecurityTradingStatus\":{\"Value\":\"100\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"f\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDEntryType\":{\"Value\":\"t\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"5\",\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"6\",\"MDEntryType\":{\"Value\":\"v\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"7\",\"MDEntryType\":{\"Value\":\"D\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"8\",\"MDEntryType\":{\"Value\":\"g\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":null,\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.665145\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "JKgxNLWAL/CIj+WH0OaBgICAwPOAgMD0gIDC9YGAgIDA9oCAwsSAgIDQ54CAg/CBgIGAgfCAgIM=",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.321Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdcdfe"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962833,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.289Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"YPL\"},\"RptSeq\":{\"Value\":\"15\"},\"MDSecurityTradingStatus\":{\"Value\":\"17\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"4\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"20.1\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"3\",\"MDEntryType\":{\"Value\":\"f\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"20.1\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":null,\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"4\",\"MDEntryType\":{\"Value\":\"s\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"5\",\"MDEntryType\":{\"Value\":\"t\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"6\",\"MDEntryType\":{\"Value\":\"u\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"7\",\"MDEntryType\":{\"Value\":\"v\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"8\",\"MDEntryType\":{\"Value\":\"17\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"200\"},\"MDEntrySize\":null,\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"9\",\"MDEntryType\":{\"Value\":\"18\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"100\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"10\",\"MDEntryType\":{\"Value\":\"D\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null},{\"$id\":\"11\",\"MDEntryType\":{\"Value\":\"g\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":null,\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.665070\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "pDewgC/wj4pQhLT/AcmAioBAhOaAgIDQ84GAgIDA9ICAwvWBgICAwPaAgNIxt4OCgICA0DG4g4GAgNDEgYCAgNDngICD8IOCg4GB8ICAgw==",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.289Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdcdf9"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962832,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.281Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"100\"},\"Symbol\":{\"Value\":\"YPL\"},\"RptSeq\":{\"Value\":\"15\"},\"MDSecurityTradingStatus\":{\"Value\":\"17\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"z\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.665007\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "JKA1MDC3gC/w5Y+BwPqAgA==",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.281Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdcdf4"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962831,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.272Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"102\"},\"Symbol\":{\"Value\":\"YPL\"},\"RptSeq\":{\"Value\":\"15\"},\"MDSecurityTradingStatus\":{\"Value\":\"17\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"g\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.664948\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "JKg5NLiAL/Dnj5KBwOeAg/D/Ab3/AauB8ICAgw==",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.272Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdcdef"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962830,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.260Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"7\"},\"Symbol\":{\"Value\":\"YPL\"},\"RptSeq\":{\"Value\":\"15\"},\"MDSecurityTradingStatus\":{\"Value\":\"100\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"J\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.664898\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "IKg5uC/wiI/lgYCAgA==",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.260Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdcdea"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962829,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.246Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"YPL\"},\"RptSeq\":{\"Value\":\"15\"},\"MDSecurityTradingStatus\":{\"Value\":\"17\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"J\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.664846\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "oDg0ti/wj4GAgIA=",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.247Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdcde5"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962828,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.232Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"100\"},\"Symbol\":{\"Value\":\"YPL\"},\"RptSeq\":{\"Value\":\"15\"},\"MDSecurityTradingStatus\":{\"Value\":\"17\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"J\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.664797\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "IKA5ty/w5Y+BgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.232Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdcde0"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962827,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.217Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"102\"},\"Symbol\":{\"Value\":\"YPL\"},\"RptSeq\":{\"Value\":\"15\"},\"MDSecurityTradingStatus\":{\"Value\":\"17\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"J\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.664747\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "ILg3NLcv8OdZUMyPkoHAyoCA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.217Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdcddb"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962826,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.206Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"7\"},\"Symbol\":{\"Value\":\"HAMI\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"z\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.664696\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "JKA5toAv8IiAgYCAgA==",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.206Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdcdd6"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962825,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.195Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"HAMI\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"z\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.664639\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "pDYzuYAv8ICBgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.195Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdcdd1"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962824,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.185Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"100\"},\"Symbol\":{\"Value\":\"HAMI\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"z\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.664590\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "JKA5sIAv8OWAgYCAgA==",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.185Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdcdcc"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962823,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.174Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"102\"},\"Symbol\":{\"Value\":\"HAMI\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"z\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.664540\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "JKA1NLCAL/DngIHA+oCA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.174Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdcdc7"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962822,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.162Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"7\"},\"Symbol\":{\"Value\":\"HAMI\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"J\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.664490\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "IKA5sC/wiICBgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.162Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdcdc2"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962821,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.151Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"HAMI\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"J\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.664439\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "oDQzuS/wgIGAgIA=",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.152Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdcdbd"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962820,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.139Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"100\"},\"Symbol\":{\"Value\":\"HAMI\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"J\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.664390\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "IKA5sC/w5YCBgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.140Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdcdb8"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962819,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.127Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"102\"},\"Symbol\":{\"Value\":\"HAMI\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"J\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.664340\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "ILAzNLAv8OdIQU3JgIHAyoCA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.127Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdcdb3"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962818,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.117Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"7\"},\"Symbol\":{\"Value\":\"USMANIAGL\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"z\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.664290\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "JKA5sIAv8IiAgYCAgA==",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.117Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b238827cb013df01dbdcdae"
+  },
+  "Channel": "4",
+  "FeedType": "MarketByOrder",
+  "PacketNum": 962817,
+  "SendingDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.106Z"
+  },
+  "TemplateId": 18,
+  "MsgType": "W",
+  "MsgName": "MDSnapshot",
+  "ServerId": "1",
+  "SeqNum": null,
+  "MsgText": "{\"$id\":\"1\",\"AppID\":{\"Value\":\"1\"},\"ApplSeqNum\":null,\"LastFragment\":{\"Value\":\"Y\"},\"MDReqID\":{\"Value\":\"639331090743110421\"},\"LastMsgSeqNumProcessed\":{\"Value\":\"6127\"},\"LastRptRequested\":null,\"MDSubOrderBookType\":{\"Value\":\"1\"},\"Symbol\":{\"Value\":\"USMANIAGL\"},\"RptSeq\":{\"Value\":\"0\"},\"MDSecurityTradingStatus\":{\"Value\":\"199\"},\"MDHaltReason\":{\"Value\":\"100\"},\"SnapshotMDEntries\":{\"Items\":[{\"$id\":\"2\",\"MDEntryType\":{\"Value\":\"z\"},\"MDEntryID\":{\"Value\":\"O0TrPpJpvkS8\"},\"MDEntryPx\":{\"Value\":\"0\"},\"MDEntrySize\":{\"Value\":\"0\"},\"NumberOfOrders\":null,\"MDEntryPositionNo\":{\"Value\":\"1\"},\"MDPriceLevel\":{\"Value\":\"10\"},\"OpenCloseIndicator\":{\"Value\":\"9\"},\"PriceNotation\":null,\"TZTransactTime\":null,\"TZPublicationTime\":null,\"AONStatus\":null,\"AONSide\":null,\"SecondaryTradeID\":null,\"PTCancellationFlag\":null,\"PTAmendmentFlag\":null,\"PartyIDs\":null}]},\"Name\":\"MDSnapshot\",\"TemplateId\":18,\"MsgType\":{\"Value\":\"W\"},\"SendingTime\":{\"Value\":\"20261217-06:57:59.664228\"}}",
+  "RawMsg": {
+    "$binary": {
+      "base64": "pDIyuIAv8ICBgICA",
+      "subType": "00"
+    }
+  },
+  "CreatedDateTimeUtc": {
+    "$date": "2026-12-17T06:58:47.106Z"
+  }
+}]
